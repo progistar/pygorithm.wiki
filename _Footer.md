@@ -1,0 +1,16 @@
+# Dynamic programming
+
+|Problem|First trial|Second trial|Optimization|Difficulty|
+|---|---|---|---|---|
+|P1463| V  | V  |   |   |
+|P2293| V  |   |   |   |
+|P2294| V  | V  |   |   |
+|P2839| V  | V  |   |   |
+|P10844| V  | V  |   |   |
+|P11052| V  | V  |   |   |
+|P11055| V  | V  |   |   |
+|P11057| V  | V  |   |   |
+|P11660| V  | V  |   |   |
+|P14501| V  | V  |   |   |
+|P15988| V  | V  |   |   |
+
