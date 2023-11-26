@@ -16,3 +16,9 @@ Popular Korean coding site: https://www.acmicpc.net/
 |P14501| V  | V  |   |   |
 |P15988| V  | V  |   |   |
 
+# Graph
+
+|Problem|Check1|Check2|Check-opt|Memo|
+|---|---|---|---|---|
+|P24479| V  |   |   |DFS|
+
