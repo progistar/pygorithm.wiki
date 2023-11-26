@@ -21,4 +21,5 @@ Popular Korean coding site: https://www.acmicpc.net/
 |Problem|Check1|Check2|Check-opt|Memo|
 |---|---|---|---|---|
 |P24479| V  |   |   |DFS|
+|P1260| V  |   |   |DFS/BFS|
 
