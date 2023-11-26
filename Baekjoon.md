@@ -1,1 +1,0 @@
-Popular Korean coding site: https://www.acmicpc.net/
