@@ -2,7 +2,7 @@ Popular Korean coding site: https://www.acmicpc.net/
 
 # Dynamic programming
 
-|Problem|Check1|Check2|Check-opt|Star|
+|Problem|Check1|Check2|Check-opt|Memo|
 |---|---|---|---|---|
 |P1463| V  | V  |   |   |
 |P2293| V  | V  |   |   |
