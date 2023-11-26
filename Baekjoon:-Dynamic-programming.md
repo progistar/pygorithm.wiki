@@ -2,10 +2,10 @@ Popular Korean coding site: https://www.acmicpc.net/
 
 # Dynamic programming
 
-|Problem|First trial|Second trial|Optimization|Difficulty|
+|Problem|First trial|Second trial|Optimization|Star|
 |---|---|---|---|---|
 |P1463| V  | V  |   |   |
-|P2293| V  |   |   |   |
+|P2293| V  | V  |   |   |
 |P2294| V  | V  |   |   |
 |P2839| V  | V  |   |   |
 |P10844| V  | V  |   |   |
