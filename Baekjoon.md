@@ -20,7 +20,7 @@ Popular Korean coding site: https://www.acmicpc.net/
 
 |Problem|Check1|Check2|Check-opt|Memo|
 |---|---|---|---|---|
-|P24479| V  |   |   |DFS|
+|P24479| V  | V  |   |DFS|
 |P1260| V  |   |   |DFS/BFS|
 |P11657| V  |   |   |Bellman-Ford|
 |P7577| V  |   |   |Bellman-Ford/Constraint graph|
