@@ -22,7 +22,7 @@ Popular Korean coding site: https://www.acmicpc.net/
 |---|---|---|---|---|
 |P24479| V  | V  |   |DFS|
 |P1260| V  |   |   |DFS/BFS|
-|P11657| V  |   |   |Bellman-Ford|
+|P11657| V  | V  |   |Bellman-Ford|
 |P7577| V  |   |   |Bellman-Ford/Constraint graph|
 |P1865| V  |   |   |Bellman-Ford|
 |P1753| V  |   |   |Dijkstra|
