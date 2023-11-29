@@ -14,7 +14,7 @@ Popular Korean coding site: https://www.acmicpc.net/
 |P11057| V  | V  |   |   |
 |P11660| V  | V  |   |   |
 |P14501| V  | V  |   |   |
-|P15988| V  | V  |   |   |
+|P15988| V  | V  | V  |   |
 
 # Graph
 
