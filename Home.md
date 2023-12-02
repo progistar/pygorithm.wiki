@@ -1,1 +1,1 @@
-Welcome to the pygorithm wiki!
+I am a weekly solver.
