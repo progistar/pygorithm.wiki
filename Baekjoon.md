@@ -2,7 +2,7 @@ Popular Korean coding site: https://www.acmicpc.net/
 
 # Dynamic programming
 
-|Problem|Check1|Check2|Check-opt|Memo|
+|Problem|Check1|Check2|Checks|Memo|
 |---|---|---|---|---|
 |P1463| V  | V  |   |   |
 |P2293| V  | V  |   |   |
@@ -11,14 +11,14 @@ Popular Korean coding site: https://www.acmicpc.net/
 |P10844| V  | V  |   |   |
 |P11052| V  | V  |   |   |
 |P11055| V  | V  |   |   |
-|P11057| V  | V  |   |   |
-|P11660| V  | V  | V  |   |
-|P14501| V  | V  | V  |   |
-|P15988| V  | V  | V  |   |
+|P11057| V  | V  | 1  |   |
+|P11660| V  | V  | 1  |   |
+|P14501| V  | V  | 1  |   |
+|P15988| V  | V  | 1  |   |
 
 # Graph
 
-|Problem|Check1|Check2|Check-opt|Memo|
+|Problem|Check1|Check2|Checks|Memo|
 |---|---|---|---|---|
 |P24479| V  | V  |   |DFS|
 |P1260| V  |   |   |DFS/BFS|
