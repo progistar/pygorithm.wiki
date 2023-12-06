@@ -9,7 +9,7 @@ Popular Korean coding site: https://www.acmicpc.net/
 |P2294| V  | V  |   |   |
 |P2839| V  | V  |   |   |
 |P10844| V  | V  |   |   |
-|P11052| V  | V  |   |   |
+|P11052| V  | V  | 1  |   |
 |P11055| V  | V  | 1  |   |
 |P11057| V  | V  | 1  |   |
 |P11660| V  | V  | 1  |   |
