@@ -24,7 +24,7 @@ Popular Korean coding site: https://www.acmicpc.net/
 |P1260| V  |   |   |DFS/BFS|
 |P11657| V  | V  |   |Bellman-Ford|
 |P7577| V  |   |   |Bellman-Ford/Constraint graph|
-|P1865| V  |   |   |Bellman-Ford|
+|P1865| V  | V  |   |Bellman-Ford|
 |P1753| V  |   |   |Dijkstra|
 |P1916| V  |   |   |Dijkstra|
 |P13549| V  |   |   |Dijkstra|
