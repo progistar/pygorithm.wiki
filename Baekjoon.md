@@ -34,3 +34,4 @@ Popular Korean coding site: https://www.acmicpc.net/
 |P11403| V  |   |   |Floyd-Warshall|
 |P11404| V  |   |   |Floyd-Warshall|
 |P13141| -  |   |   |Floyd-Warshall|
+|P2252| V  |   |   |DAG|
