@@ -35,3 +35,9 @@ Popular Korean coding site: https://www.acmicpc.net/
 |P11404| V  |   |   |Floyd-Warshall|
 |P13141| -  |   |   |Floyd-Warshall|
 |P2252| V  |   |   |DAG|
+
+# Sorting
+
+|Problem|Check1|Check2|Checks|Memo|
+|---|---|---|---|---|
+|P2751| V  |   |   |Merge sorting|
